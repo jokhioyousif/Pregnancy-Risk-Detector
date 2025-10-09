@@ -394,7 +394,7 @@ st.markdown("""
     <em>📝 Note: Always speak with a qualified doctor or medical professional about your health.</em><br><br>
     <span style="font-size: 0.85rem; color: #6b7280;">
         © 2025 <strong>Pregnancy Risk Detector</strong> | Empowering maternal health through AI<br>
-        <em>Built with ❤️ by Adeel Iqbal</em>
+        <em>Built with ❤️ by Muhammad Yousif</em>
     </span>
 </div>
 """, unsafe_allow_html=True)
